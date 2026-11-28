@@ -2,7 +2,7 @@
 
 CS Undergraduate Student, Beijing Information Science and Technology University
 
-- **Email:** chrisrenn8@gmail.com
+- **Email:** chrisrennn8@gmail.com
 - **ORCID:** https://orcid.org/0009-0005-5961-0238
 - **Research interests:** reinforcement learning, legged robot locomotion, sim-to-real
 
